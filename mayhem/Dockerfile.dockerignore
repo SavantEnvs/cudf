@@ -1,0 +1,2 @@
+# Build outputs of mayhem/build.sh; rebuilt inside the image.
+mayhem/build/

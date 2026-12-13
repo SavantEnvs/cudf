@@ -1,0 +1,11 @@
+project: savantenvs/cudf
+target: fuzz_orc_tail
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_orc_tail/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_orc_tail
+    libfuzzer: true
+    timeout: 5
